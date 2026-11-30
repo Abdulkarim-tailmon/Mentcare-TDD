@@ -4,10 +4,4 @@ def is_valid_email(email):
 
     username, domain = email.split("@")
 
-    if username == "":
-        return False
-
-    if domain == "":
-        return False
-
-    return True
+    return bool(username and domain)
